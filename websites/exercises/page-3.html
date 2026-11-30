@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Jigdensuren Amartuvshin 80990 -->
+
+
+<head>
+      
+    <meta charset="UTF-8">
+      
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Web Page with Sections</title>
+    <meta name="description" content="A sample web page with multiple sections.">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        body {
+            @apply font-serif text-blue-200;
+            
+        }
+        header {
+            @apply pt-8 px-[9%] pb-[42px] md:py-[3%] md:px-[20%];
+            }
+        header h1 {
+            @apply font-serif font-bold text-6xl md:text-9xl mb-10 text-blue-800;
+            }
+        header h2  {
+            @apply italic text-3xl md:text-5xl text-blue-800;
+        }
+
+        section {   
+            @apply pt-8 px-[9%] pb-[42px] md:py-[3%] md:px-[20%];
+            }
+        section h2 {   
+            @apply mt-8 font-bold tracking-tight text-2xl md:text-4xl text-blue-800;
+            }
+
+        section p {   
+            @apply mb-4 text-lg md:text-2xl text-blue-800;
+            }
+
+        .section-1 {
+            @apply bg-yellow-200;
+        }
+        .section-2 {
+            @apply bg-green-200;
+        }
+        .section-3 {
+            @apply bg-orange-200;
+        }
+
+    </style>
+
+
+</head>
+
+<body>
+    <!-- Hero block -->
+    <header>
+        <h1>Big heading</h1>
+        <h2>Smaller sub-heading</h2>
+    </header>
+
+    <!-- Main content of web page in sections -->
+    <main>
+        <section class="section-1">
+            <h2>Smaller Heading</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi
+                sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in
+                quisquam?</p>
+
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi
+                sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in
+                quisquam?</p>
+
+        </section>
+
+        <section class="section-2">
+            <h2>Smaller Heading</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi
+                sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in
+                quisquam?</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi
+                sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in
+                quisquam?</p>
+
+        </section>
+
+        <section class="section-3">
+            <h2>Smaller Heading</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi
+                sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in
+                quisquam?</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi
+                sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in
+                quisquam?</p>
+
+            <p><a href="../index.html">&#8592; Back to Home page</a></p>
+        </section>
+
+
+    </main>
+    <!-- main content ends here -->
+</body>
+
+</html>
